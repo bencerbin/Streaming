@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D3.js Examples</title>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link rel="stylesheet" href="static/style/style.css">
+</head>
+<body>
+    <div class="container">
+    <h1 class="title">Spotify Analytics</h1>
+
+   
+    <div class="dashboard"> 
+
+        <div id="loading">
+            <div class="spinner"></div>
+            <p>Loading dashboard...</p>
+        </div>
+
+        <!-- SCATTER -->
+        <div class="scatter-section" id="scatter-section">
+            <h2>Track Watch</h2>
+            <div id="scatter-controls"></div>
+            <div class="scatter-chart" id="scatter-chart"></div>
+        </div>
+
+        <!-- NEW WRAPPER -->
+        <div class="bottom-row">
+
+            <!-- LEFT BAR -->
+            <div class="bar-section" id="bar-section">   
+                <h2>Top 10 Artists</h2>
+                <div id="bar-controls"></div>
+                <div class="bar-chart" id="bar-chart"></div>
+            </div>
+
+            <!-- RIGHT BAR -->
+            <div class="platform-comparison" id="platform-comparison">
+                <h2>Platform Comparison</h2>
+                <div id="platform-controls"></div>
+                <div class="platform-chart" id="platform-chart"></div>
+            </div>
+
+        </div>
+
+    </div> 
+</div>
+    <script src="static/js/streaming.js"></script>
+
+</body>
+</html>
